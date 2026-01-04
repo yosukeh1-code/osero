@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Othello Masters",
+  "description": "A high-end, responsive Othello (Reversi) game featuring an AI opponent powered by Gemini 3 Flash. Experience smooth animations, strategic gameplay, and real-time move suggestions.",
+  "requestFramePermissions": []
+}
